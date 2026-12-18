@@ -38,6 +38,7 @@ server: MCPServer = MCPServer(
 @server.tool(
     title="Watchlist diff (new filings, news spike, insider sales, pre-market)",
     annotations={"readOnlyHint": True, "openWorldHint": True},
+    structured_output=False,
 )
 def watchlist_diff(tickers: list[str] | str, window_hours: int = 24) -> str:
     """Diff a US-stock watchlist over the last window and return what changed.
@@ -53,6 +54,7 @@ def watchlist_diff(tickers: list[str] | str, window_hours: int = 24) -> str:
 @server.tool(
     title="One ticker's catalysts (filings with original links, news, chatter, earnings date)",
     annotations={"readOnlyHint": True, "openWorldHint": True},
+    structured_output=False,
 )
 def ticker_catalysts(ticker: str, window_hours: int = 24, include_earnings_excerpt: bool = False) -> str:
     """Detail for a single ticker: every new filing with its EDGAR link and a Form 4 breakdown.
