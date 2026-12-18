@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "stock-catalyst": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/splee73/stock-catalyst-mcp",
+        "stock-catalyst-mcp"
+      ],
+      "env": {
+        "STOCK_CATALYST_USER_AGENT": "your-app/0.1 (contact: you@example.com)"
+      }
+    }
+  }
+}

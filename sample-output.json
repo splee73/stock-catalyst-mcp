@@ -1,0 +1,1645 @@
+{
+  "schema_version": "0.1-sample",
+  "disclaimer": "투자 조언이 아닙니다 / Not investment advice",
+  "notice": "Sample window scan (first run, no baseline): every filing accepted inside the 24.3h window is listed. Generated 2026-12-18 20:31 KST from free public sources.",
+  "report_id": "stock-catalyst-sample-2026-12-18",
+  "generated_at_utc": "2026-12-18T11:31:11Z",
+  "generated_at_kst": "2026-12-18 20:31 KST",
+  "watchlist": [
+    "MU",
+    "NKE",
+    "AMD",
+    "ADBE",
+    "MRVL"
+  ],
+  "diff_window": {
+    "from_utc": "2026-12-17T11:15:00Z",
+    "from_kst": "2026-12-17 20:15 KST",
+    "to_utc": "2026-12-18T11:31:11Z",
+    "to_kst": "2026-12-18 20:31 KST",
+    "hours": 24.3
+  },
+  "diff_engine": {
+    "mode": "sample — first run without a stored baseline: shows everything accepted inside the 24h window",
+    "production_rule": "Per-ticker KVS snapshot (filing accession numbers, Form 4 accession, news URLs, Bluesky post IDs). Run N returns only items whose stable ID was not in the snapshot of run N-1; first run stores a baseline and emits no alerts (same pattern as Actor 2/4).",
+    "item_keys": {
+      "sec": "accessionNumber",
+      "news": "url",
+      "bluesky": "post cid (if persisted)",
+      "earnings_calendar": "symbol+reportDate"
+    }
+  },
+  "sources": [
+    "SEC EDGAR data.sec.gov submissions + Archives (8-K, 10-Q, S-3ASR, S-4/A, Form 4 XML)",
+    "CNBC quick quote (last close + pre-market extended quote)",
+    "Google News RSS search",
+    "Bluesky api.bsky.app searchPosts",
+    "Alpha Vantage EARNINGS_CALENDAR (demo)"
+  ],
+  "summary": [
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "priority": "high",
+      "catalyst_types": [
+        "8-K 2.02 실적 발표",
+        "10-Q 분기보고서",
+        "S-3ASR shelf 등록",
+        "뉴스 언급 24h 상한(100+)",
+        "Bluesky 언급 활발"
+      ],
+      "last_close": {
+        "date": "2026-12-17",
+        "price": 859.81,
+        "change_pct": 7.2363
+      },
+      "premarket": {
+        "price": 810.68,
+        "change_pct": -5.7141
+      },
+      "new_sec_filings": 3,
+      "news_24h": 100,
+      "news_spike_x": null,
+      "headline_tone_pct": -4.0,
+      "bluesky_mentions_24h": 87,
+      "bluesky_lower_bound": true
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike, Inc",
+      "priority": "high",
+      "catalyst_types": [
+        "8-K 2.02 실적 발표",
+        "뉴스 급증 2.32x",
+        "Bluesky 언급 활발"
+      ],
+      "last_close": {
+        "date": "2026-12-17",
+        "price": 34.01,
+        "change_pct": 1.2504
+      },
+      "premarket": {
+        "price": 32.95,
+        "change_pct": -3.1167
+      },
+      "new_sec_filings": 1,
+      "news_24h": 88,
+      "news_spike_x": 2.32,
+      "headline_tone_pct": -34.1,
+      "bluesky_mentions_24h": 140,
+      "bluesky_lower_bound": true
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices, Inc.",
+      "priority": "high",
+      "catalyst_types": [
+        "Form 4 장내 매도 $20.6M",
+        "뉴스 언급 24h 상한(100+)",
+        "Bluesky 언급 활발"
+      ],
+      "last_close": {
+        "date": "2026-12-17",
+        "price": 507.18,
+        "change_pct": 11.603
+      },
+      "premarket": {
+        "price": 496.3,
+        "change_pct": -2.1452
+      },
+      "new_sec_filings": 2,
+      "news_24h": 100,
+      "news_spike_x": null,
+      "headline_tone_pct": 21.0,
+      "bluesky_mentions_24h": 85,
+      "bluesky_lower_bound": true
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "priority": "high",
+      "catalyst_types": [
+        "Form 4 장내 매도 $19.8M",
+        "Bluesky 언급 활발"
+      ],
+      "last_close": {
+        "date": "2026-12-17",
+        "price": 202.45,
+        "change_pct": 0.5813
+      },
+      "premarket": {
+        "price": 203.66,
+        "change_pct": 0.5977
+      },
+      "new_sec_filings": 4,
+      "news_24h": 20,
+      "news_spike_x": 0.54,
+      "headline_tone_pct": -10.0,
+      "bluesky_mentions_24h": 97,
+      "bluesky_lower_bound": true
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "priority": "medium",
+      "catalyst_types": [
+        "S-4/A 합병 등록서류 수정",
+        "Form 4 장내 매도 $1.1M",
+        "뉴스 급증 1.81x"
+      ],
+      "last_close": {
+        "date": "2026-12-17",
+        "price": 176.685,
+        "change_pct": 11.0179
+      },
+      "premarket": {
+        "price": 172.0,
+        "change_pct": -2.6516
+      },
+      "new_sec_filings": 2,
+      "news_24h": 47,
+      "news_spike_x": 1.81,
+      "headline_tone_pct": 10.6,
+      "bluesky_mentions_24h": 15,
+      "bluesky_lower_bound": false
+    }
+  ],
+  "tickers": [
+    {
+      "ticker": "MU",
+      "company": "Micron Technology, Inc.",
+      "quote": {
+        "source": "CNBC quick quote (quote.cnbc.com)",
+        "name": "Micron Technology, Inc.",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "market_status": "PRE_MKT",
+        "as_of_quote_time": "Fri Dec 18 06:31:12 EST 2026",
+        "last_close": {
+          "date": "2026-12-17",
+          "price": 859.81,
+          "change_pct": 7.2363,
+          "prev_close": 801.79
+        },
+        "premarket": {
+          "type": "PRE_MKT",
+          "price": 810.68,
+          "change_pct": -5.7141,
+          "time": "2026-12-18T06:31:04.564-0500",
+          "volume": 1697204.0
+        },
+        "fundamentals": {
+          "market_cap": "1101359.8625M",
+          "pe_ttm": 7.7578,
+          "week52_high": 1255.0,
+          "week52_low": 245.0,
+          "one_year_price_change_pct": 269.7948,
+          "ten_day_avg_volume": 41404081.0,
+          "dividend": 0.6
+        }
+      },
+      "new_sec_filings": [
+        {
+          "form": "S-3ASR",
+          "filing_date": "2026-12-18",
+          "accepted_utc": "2026-12-18T00:20:50Z",
+          "accepted_kst": "2026-12-18 09:20 KST",
+          "accession": "0001104659-26-138624",
+          "primary_document": "tm2632039-1_s3asr.htm",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/0001104659-26-138624-index.htm",
+          "description": "S-3ASR 자동 일괄등록(shelf) 등록신고서",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm"
+        },
+        {
+          "form": "10-Q",
+          "filing_date": "2026-12-18",
+          "accepted_utc": "2026-12-18T00:07:14Z",
+          "accepted_kst": "2026-12-18 09:07 KST",
+          "accession": "0000723125-26-000044",
+          "primary_document": "mu-20261203.htm",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm",
+          "description": "10-Q 분기보고서",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm"
+        },
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T21:02:00Z",
+          "accepted_kst": "2026-12-18 06:02 KST",
+          "accession": "0000723125-26-000042",
+          "primary_document": "mu-20261217.htm",
+          "items": "2.02,9.01",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+          "description": "8-K 현재보고서",
+          "item_descriptions": [
+            {
+              "item": "2.02",
+              "description": "Results of Operations and Financial Condition (실적 발표)"
+            },
+            {
+              "item": "9.01",
+              "description": "Financial Statements and Exhibits"
+            }
+          ],
+          "exhibit_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "exhibit_file": "a2027q1ex991-pressrelease.htm"
+        }
+      ],
+      "news": {
+        "source": "Google News RSS search",
+        "query_24h": "MU stock when:1d",
+        "articles_24h": 100,
+        "articles_24h_capped": true,
+        "query_prev_day": "MU stock after:2026-12-16 before:2026-12-17",
+        "articles_prev_day": 100,
+        "spike_x": null,
+        "spike_capped": true,
+        "top_headlines": [
+          {
+            "title": "Why Micron Stock Is Falling Friday - Benzinga",
+            "source": "Benzinga",
+            "published_utc": "2026-12-18T11:26:24Z",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2dzOThfdTNZM01Nb0FDRXZRVWRXZ2lZdmVFczFKN1gxMTBWUjMtSEREZWxQRDJET3hFUXRTT1hMNFlpMktvVE5yVEkwdHlFQThOeXRYQi1wSUk4NXRza1BVeGY1MDMzSl8wSEc1d1pDM1lXSmZxUXFOaHh6cGE4ZG1lMzBrSVlEVk93OWVrcDk?oc=5"
+          },
+          {
+            "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus - Stocktwits",
+            "source": "Stocktwits",
+            "published_utc": "2026-12-18T10:25:03Z",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUVR0emMxOTdtSUZGM0pjSlhKUnVGUDNWMlk4ZHJrQzhEdHFodjlWSG9DQ2NILThSVUF2dWF5VVJNcThaRDNMVHJpZ1RPbmczOHAwOG5LNG83VUhEd2hoNnpNSVNHRHZ2aDZWN2d4NkdCU01qUzEtWXJVem40Vzl5Szc2U1ZRWHFuUS03WHJVN09Hc0ZsY2JCMlhJbG5hXzdJZnQyNllpVU5fNzJqYU5XaVl1R0NJNlhfZ0FaNzVHS0FzQXY1QWZGa09Ga093MEpvQzRTNWdrNnNKTkw5QkZzdDdUUUhZV3I2TzV0Vk90ZDNCMzBxQ3dpb3JIS0U4amEyZloxSFdn?oc=5"
+          },
+          {
+            "title": "Micron Technology, Inc. Stock 12‑Month Price Target Cut to $1,443.51, Implies 68% Upside - TradingView",
+            "source": "TradingView",
+            "published_utc": "2026-12-18T10:20:00Z",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbkFCNGxqVmhoaVdJTl84ZUZZN09uemhZczg2Y1psN1BJNXhVMWYzX3lDTlIzemxuVWg2cjdsY0JjZjJXNV9VZi1VTTl3OHI5NGtXV2k4eWNwUzBvdG5WYUtia0J0NW0tS2RnUWpkS3RVX3hsbGtlTS02bUZjb3hiVzlfaG1lUVV5Nm5uMnNCdzRZaWpSV2FIQkh3c2wwby1fUkdBTDNlZVRodFRqT2NXSUs1QUFycTlrQVVsell5Qm5oT1VsY2FfaVMyNUVocDNnYWpnUWd2RWNUcktjVVE?oc=5"
+          },
+          {
+            "title": "Micron Is Up 281% in a Year. Wells Fargo Says That’s Enough - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "published_utc": "2026-12-18T10:11:01Z",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYk9JellJemdMTFdYR19kODd5UDRtRUJTOUNMS3lRdkJ5WTY4Z3BVY3JBZFU4S1BvN2hoTXBPTjZpb0tJSzZSWVZDVFV6UVNuX2VnVTlCUUoyMzBtUGF3U2ZyNlN6SDg4WVlQOGtKMVcxU2dJdFZSZzVQd2s3RDZ6VGpPRkpJWkJoNWdsM3M3TGthRHk5TmNz?oc=5"
+          },
+          {
+            "title": "Stock Market Today: Dow, S&P 500 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU - Benzinga",
+            "source": "Benzinga",
+            "published_utc": "2026-12-18T10:02:14Z",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQnpfYWtsRkRXNjVncmFBWHNEZGFwYVBjc05KZjd0NXJyNGpBSE04ZGVDQmdiM01qdWdKdkVyalBrNV95ME5CMTVtWW5JRlE5T0w1MS1LYVRlaGFrRUhjamVxdERqYVBMbkFsYzVWVGp6Vk5XRVF1dFN1UVhWS1FjUkt0c3piMzRUSVN2Z2pydF8zMkI3bVZ3VVhWZ0VadzdhWWVmMWhoajlHOUs1d29raDhXYVZ2OTZsb0lEbC14RUNwRHNkYzVDaHctNjdXcmM2bTdZOFRfM0RJemVFQkowSE53YWNlRDJUYW9kMENDNXRZTWhjV3NuVVBxXzkzdzk3NDhPWg?oc=5"
+          },
+          {
+            "title": "MU Dec 2026 480.000 call (MU261218C00480000) stock price, news, quote and history - Yahoo Finance UK",
+            "source": "Yahoo Finance UK",
+            "published_utc": "2026-12-18T09:39:03Z",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tRzFzX3ZzRWdCdHFqRUwydXFVX0pIVVN5d214aXJjSFI5cjJiSXNWN0JzWUtTYVRYSlpqQXFDcjhaODVxTTVCc240X3BfYlZFLUhpdUl2aUl3UHkxX1pjS3BzUQ?oc=5"
+          }
+        ],
+        "tone": {
+          "articles_scored": 100,
+          "positive_headlines": 22,
+          "negative_headlines": 26,
+          "net_tone_pct": -4.0,
+          "method": "deterministic lexicon on Google News headlines (ingredient only, not a product)"
+        }
+      },
+      "social": {
+        "source": "Bluesky api.bsky.app app.bsky.feed.searchPosts (unauthenticated)",
+        "queries": [
+          {
+            "query": "$MU",
+            "returned": 99,
+            "covered_hours": 2.4,
+            "capped_at_100": false,
+            "capped_within_24h": false
+          },
+          {
+            "query": "MU",
+            "returned": 99,
+            "covered_hours": 2.4,
+            "capped_at_100": false,
+            "capped_within_24h": false
+          },
+          {
+            "query": "Micron",
+            "returned": 100,
+            "covered_hours": 4.7,
+            "capped_at_100": true,
+            "capped_within_24h": true
+          }
+        ],
+        "unique_posts_retrieved": 193,
+        "matched_posts": 87,
+        "mentions_6h": 87,
+        "mentions_24h": 87,
+        "cashtag_mentions_24h": 9,
+        "mentions_prev_24h": null,
+        "spike_x": null,
+        "lower_bound": true,
+        "method_note": "searchPosts returns max 100 posts per query and cursor page 2 is 403; when the 100-cap is hit inside 24h the count is a lower bound (≥). Keyword search includes non-financial brand chatter, so treat this as one ingredient only.",
+        "sample_texts": [
+          {
+            "published_utc": "2026-12-18T11:30:21.937Z",
+            "has_cashtag": true,
+            "text": "$MU gets a bigger price target from Melius  - Melius keeps its Buy on Micron and lifts the PT to $1,150 from $1,000 - Analyst sees longer-extending supply agree"
+          },
+          {
+            "published_utc": "2026-12-18T11:27:17.512Z",
+            "has_cashtag": true,
+            "text": "Micron $MU beat forecasts and said its AI memory chips are sold out for 2027, but the stock fell in extended trading.  1. It added $36B to its buyback 2. Nov 20"
+          },
+          {
+            "published_utc": "2026-12-18T11:19:28.068Z",
+            "has_cashtag": true,
+            "text": "$MU some may view the $36B buyback increase as a disappointment against hyped/jaw-dropping estimates;  management chose to balance it with a $25B capex plan...I"
+          }
+        ]
+      },
+      "earnings_8k_2_02_dates": [
+        "2026-12-17",
+        "2026-09-30",
+        "2026-06-24",
+        "2026-03-18"
+      ],
+      "earnings_calendar_upcoming": [],
+      "verified_highlights": {
+        "form": "8-K item 2.02 (EX-99.1, 2026-12-17 16:02 ET)",
+        "fiscal_period": "fiscal Q1 2027 (ended 2026-12-03)",
+        "bullets": [
+          "매출 $63.61B — 전분기 $54.23B, 전년동기 $13.64B 대비 큰 폭 증가(회사 발표상 record).",
+          "GAAP EPS $41.19 / Non-GAAP EPS $39.93, GAAP 순이익 $47.21B, GAAP 총마진 86.7% (Non-GAAP 87.0%).",
+          "FQ2 2027 가이던스: 매출 $68.0B ± $1.5B, 총마진 약 87%, Non-GAAP EPS $43.50 ± $1.00 (GAAP $43.15 ± $1.00).",
+          "분기 배당 $0.15/주 (2027-01-13 지급, 2026-12-28 기준일) 및 자사주 매입 한도 $36.00B 증액 발표.",
+          "영업현금흐름 $48.25B, capex net $11.73B, 조정 FCF $36.52B, 현금·유가증권 $119.15B."
+        ],
+        "next_earnings": "다음 분기 실적 일정은 이번 24시간 창의 무료 소스에서 미확인 (Alpha Vantage 3개월 캘린더에 미포함)."
+      },
+      "signal": {
+        "priority": "high",
+        "catalyst_types": [
+          "8-K 2.02 실적 발표",
+          "10-Q 분기보고서",
+          "S-3ASR shelf 등록",
+          "뉴스 언급 24h 상한(100+)",
+          "Bluesky 언급 활발"
+        ],
+        "rule_hits": [
+          "8-K item 2.02",
+          "premarket -5.7%",
+          "prior close +7.2%"
+        ]
+      }
+    },
+    {
+      "ticker": "NKE",
+      "company": "Nike, Inc",
+      "quote": {
+        "source": "CNBC quick quote (quote.cnbc.com)",
+        "name": "Nike, Inc",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "market_status": "PRE_MKT",
+        "as_of_quote_time": "Fri Dec 18 06:31:15 EST 2026",
+        "last_close": {
+          "date": "2026-12-17",
+          "price": 34.01,
+          "change_pct": 1.2504,
+          "prev_close": 33.59
+        },
+        "premarket": {
+          "type": "PRE_MKT",
+          "price": 32.95,
+          "change_pct": -3.1167,
+          "time": "2026-12-18T06:28:30.240-0500",
+          "volume": 405092.0
+        },
+        "fundamentals": {
+          "market_cap": "50515.3591M",
+          "pe_ttm": 17.7431,
+          "week52_high": 68.49,
+          "week52_low": 31.97,
+          "one_year_price_change_pct": -49.3296,
+          "ten_day_avg_volume": 23731669.0,
+          "dividend": 1.64
+        }
+      },
+      "new_sec_filings": [
+        {
+          "form": "8-K",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T21:15:11Z",
+          "accepted_kst": "2026-12-18 06:15 KST",
+          "accession": "0000320187-26-000222",
+          "primary_document": "nke-20261217.htm",
+          "items": "2.02,9.01",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm",
+          "description": "8-K 현재보고서",
+          "item_descriptions": [
+            {
+              "item": "2.02",
+              "description": "Results of Operations and Financial Condition (실적 발표)"
+            },
+            {
+              "item": "9.01",
+              "description": "Financial Statements and Exhibits"
+            }
+          ],
+          "exhibit_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+          "exhibit_file": "q2fy27exhibit991er.htm"
+        }
+      ],
+      "news": {
+        "source": "Google News RSS search",
+        "query_24h": "NKE stock when:1d",
+        "articles_24h": 88,
+        "articles_24h_capped": false,
+        "query_prev_day": "NKE stock after:2026-12-16 before:2026-12-17",
+        "articles_prev_day": 38,
+        "spike_x": 2.32,
+        "spike_capped": false,
+        "top_headlines": [
+          {
+            "title": "Nike stock rating reiterated by BMO Capital on FY28 earnings concerns - Investing.com Canada",
+            "source": "Investing.com Canada",
+            "published_utc": "2026-12-18T10:50:19Z",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVDVQemhYd19ObENOWXFVM1NiaTkwYjZmeS1Ecm9nX2k0TDgzZ1Zndy02NEVCeFVGQmpUTG5DRXB2OC1UWXc1T0FPVFFGTWJZdVFIZHYtMnE1WXJnWGN6NlV2bV95dzQxd21PNzROMHY4OG9Cb2luMWJZbU8wNmJSWmJ2MDFWcWtrRDlNRjZOOXBfR19EQTZTWVY4WU1Eb0FLalhvc1FNX2ExV1R2Q3VyUkpkam1fUW95LTZqMnNNTE1wbVIxZ3AxX2lR?oc=5"
+          },
+          {
+            "title": "Nike stock rating maintained by Telsey amid broad sales decline in Q2 - Investing.com Canada",
+            "source": "Investing.com Canada",
+            "published_utc": "2026-12-18T10:43:59Z",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2Zja1FKTXFfeTUyUGpiNzlkN3ZxYXlwN01XYzE3YTlsV0tzMTBRdnpucE1LOEhmR2hmN2U5QUMxUUw0MmM0MDZFc1dBcmxwS1NjTmVEaV9VSkIwMERuUjVzczNFcGdwUlR0TkRVNEhGMUpkd3pfX3g3V2hvVFh3V1ZJUHFQY2FDNEJhaGEwX0Y3VHR3X0xqRGlYZWQ3YVpDS1NBdUxkY2tEdUR5VjlCd0ZKUml3VVJWX1h3UUhTRF9iQzJkdXdybEN3?oc=5"
+          },
+          {
+            "title": "Nike's earnings disaster shows its turnaround is going nowhere - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "published_utc": "2026-12-18T10:34:07Z",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWUZJRFdwbmFzelMya0JRbEVLeGlVQjdtWGhzZmFBUU5YR0dYQUJPcENZcF9ZOUt6UDhDMkxmbHpnQlcxOUtUclN2bjVUM01OeWszeFlNU0ZpRXZFOUVBQmI2WFI2cGVrYk5tek5EWUt4elNuUXF6RDcyYS1MRkd5U280cHNTdFMtZ2g2MURwMG94a05pcWtWOFZfaW1HX1JFM0dmYzNuTDluUndsbDVIZDhPMFBtbERuaHc?oc=5"
+          },
+          {
+            "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus - Stocktwits",
+            "source": "Stocktwits",
+            "published_utc": "2026-12-18T10:25:03Z",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUVR0emMxOTdtSUZGM0pjSlhKUnVGUDNWMlk4ZHJrQzhEdHFodjlWSG9DQ2NILThSVUF2dWF5VVJNcThaRDNMVHJpZ1RPbmczOHAwOG5LNG83VUhEd2hoNnpNSVNHRHZ2aDZWN2d4NkdCU01qUzEtWXJVem40Vzl5Szc2U1ZRWHFuUS03WHJVN09Hc0ZsY2JCMlhJbG5hXzdJZnQyNllpVU5fNzJqYU5XaVl1R0NJNlhfZ0FaNzVHS0FzQXY1QWZGa09Ga093MEpvQzRTNWdrNnNKTkw5QkZzdDdUUUhZV3I2TzV0Vk90ZDNCMzBxQ3dpb3JIS0U4amEyZloxSFdn?oc=5"
+          },
+          {
+            "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest - MarketWatch",
+            "source": "MarketWatch",
+            "published_utc": "2026-12-18T10:14:00Z",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaE0yekhGd2l5YURCaVl4UUxmcTd1THFEYWdxVFlrX05oa1IyTG9zSTE0TEx2WXQ4Q3hLV0RHdHRaQ3dYVnRsUjlTOFhWeW5JMGt2dzZHNU9XVXRRT1Y2MlE1ZFhaQW5XWXhWTURxaUlYMHdOYUxwVVloczdZb2ZNYVAxWEZjSFA0UEZyalI4SmgybWtfUEhaWkFnVXZWQ3pVbnBTZWlEd1ZabXlnSGdMcHk1V2UxazRMVWl5WUlZY1JFOVNTNXUwNWJRbC10QQ?oc=5"
+          },
+          {
+            "title": "Nike Stock Slips After Q2 Earnings Miss: Can NKE Hold $33.31? - TradingKey",
+            "source": "TradingKey",
+            "published_utc": "2026-12-18T10:01:36Z",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOc0tIVDh4Y013NFduYjd1TGNxR2NlU0hUWDlPZlkxSndWT2RWM3J4MGhiTnRXY1g5a2dLWmZSUHJTMFVyYVlTN3dlTHE3S0NFcWRSVkMteTVZOGZNc3NDeHVSbnZJM3J0OFRQQUIyOGRRTEtmLVhxVjJOdk10YzVDUmFBSlZOdFNyclVzRXZKbTFLWC1MNS1LLWNlNnFSWGtIekJUWnRvUEZxR25KcF94bU92TGlCVW85SndzMHZ5U0NIMURFZ0VyNVZ5dG9SSFV5bVg0T1ZPYWhNY0I0Rm5xaS1CUTZkZnF4NFlyNWhoOURhR0N4ZFpQMHo5eWJvY3JZUkNVYjJR?oc=5"
+          }
+        ],
+        "tone": {
+          "articles_scored": 88,
+          "positive_headlines": 6,
+          "negative_headlines": 36,
+          "net_tone_pct": -34.1,
+          "method": "deterministic lexicon on Google News headlines (ingredient only, not a product)"
+        }
+      },
+      "social": {
+        "source": "Bluesky api.bsky.app app.bsky.feed.searchPosts (unauthenticated)",
+        "queries": [
+          {
+            "query": "$NKE",
+            "returned": 100,
+            "covered_hours": 158.7,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "NKE",
+            "returned": 100,
+            "covered_hours": 158.7,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "Nike",
+            "returned": 100,
+            "covered_hours": 4.3,
+            "capped_at_100": true,
+            "capped_within_24h": true
+          }
+        ],
+        "unique_posts_retrieved": 200,
+        "matched_posts": 177,
+        "mentions_6h": 97,
+        "mentions_24h": 140,
+        "cashtag_mentions_24h": 29,
+        "mentions_prev_24h": null,
+        "spike_x": null,
+        "lower_bound": true,
+        "method_note": "searchPosts returns max 100 posts per query and cursor page 2 is 403; when the 100-cap is hit inside 24h the count is a lower bound (≥). Keyword search includes non-financial brand chatter, so treat this as one ingredient only.",
+        "sample_texts": [
+          {
+            "published_utc": "2026-12-18T09:45:31.188Z",
+            "has_cashtag": true,
+            "text": "$NKE classics collapse explains most of the revenue decline"
+          },
+          {
+            "published_utc": "2026-12-18T05:50:41.825Z",
+            "has_cashtag": true,
+            "text": "$NKE fiscal Q2 revenue fell 11%, and the stock dropped after hours as China stayed weak. Chart: finviz.com/quote.ashx?t... Newsletter: merlintrader.beehiiv.com/"
+          },
+          {
+            "published_utc": "2026-12-18T05:00:34.502Z",
+            "has_cashtag": true,
+            "text": "$NKE guidance shift: Fiscal 25 revenue outlook moved from growth versus the prior year to down mid-single digits one quarter later. https://recantly.com/r/nke-f"
+          }
+        ]
+      },
+      "earnings_8k_2_02_dates": [
+        "2026-12-17",
+        "2026-10-01",
+        "2026-06-30",
+        "2026-06-23"
+      ],
+      "earnings_calendar_upcoming": [],
+      "verified_highlights": {
+        "form": "8-K item 2.02 (EX-99.1, 2026-12-17 16:15 ET)",
+        "fiscal_period": "fiscal Q2 2027 (ended 2026-11-30)",
+        "bullets": [
+          "매출 $11.0B, 전년동기 대비 -11% (보고·환율중립 모두).",
+          "총마진 40.8% (+20bp), 판관비 $3.7B (-9%), 영업이익 $820M (-18%), 희석 EPS $0.37.",
+          "Greater China 매출 $1,014M (전년 $1,423M, -29% / 환율중립 -32%); NIKE Direct $4.2B (-9%), 도매 $6.6B (-12%), Converse $218M (-27%).",
+          "FY2027 전망 재확인: 매출 high-single-digit 감소, 영업이익은 매출보다 더 빠르게 감소, 조정 영업마진 약 6%."
+        ],
+        "next_earnings": "다음 분기 실적 일정은 이번 24시간 창의 무료 소스에서 미확인 (직전 8-K 2.02: 2026-10-01)."
+      },
+      "signal": {
+        "priority": "high",
+        "catalyst_types": [
+          "8-K 2.02 실적 발표",
+          "뉴스 급증 2.32x",
+          "Bluesky 언급 활발"
+        ],
+        "rule_hits": [
+          "8-K item 2.02",
+          "premarket -3.1%"
+        ]
+      }
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices, Inc.",
+      "quote": {
+        "source": "CNBC quick quote (quote.cnbc.com)",
+        "name": "Advanced Micro Devices, Inc.",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "market_status": "PRE_MKT",
+        "as_of_quote_time": "Fri Dec 18 06:31:18 EST 2026",
+        "last_close": {
+          "date": "2026-12-17",
+          "price": 507.18,
+          "change_pct": 11.603,
+          "prev_close": 454.45
+        },
+        "premarket": {
+          "type": "PRE_MKT",
+          "price": 496.3,
+          "change_pct": -2.1452,
+          "time": "2026-12-18T06:31:15.902-0500",
+          "volume": 378898.0
+        },
+        "fundamentals": {
+          "market_cap": "831819.3247M",
+          "pe_ttm": 108.7039,
+          "week52_high": 658.52,
+          "week52_low": 188.22,
+          "one_year_price_change_pct": 142.4726,
+          "ten_day_avg_volume": 26001936.0,
+          "dividend": null
+        }
+      },
+      "new_sec_filings": [
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T21:21:33Z",
+          "accepted_kst": "2026-12-18 06:21 KST",
+          "accession": "0000002488-26-000231",
+          "primary_document": "xslF345X06/wk-form4_1797542491.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/0000002488-26-000231-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/wk-form4_1797542491.xml",
+          "owners": [
+            {
+              "name": "Su Lisa T",
+              "isDirector": "1",
+              "isOfficer": "1",
+              "officerTitle": "Chair, President & CEO",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "Chair, President & CEO",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 7920.0,
+              "price_per_share": 410.05,
+              "value_usd": 3247596.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 32080.0,
+              "price_per_share": 411.08,
+              "value_usd": 13187446.4
+            }
+          ],
+          "derivative_transactions": [],
+          "transaction_summary": {
+            "open_market_sold_shares": 40000.0,
+            "open_market_sold_value_usd": 16435042.4,
+            "tax_withholding_shares": 0,
+            "tax_withholding_value_usd": 0,
+            "acquired_shares": 0,
+            "derivative_exercised_shares": 0
+          }
+        },
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T21:19:12Z",
+          "accepted_kst": "2026-12-18 06:19 KST",
+          "accession": "0000002488-26-000229",
+          "primary_document": "xslF345X06/wk-form4_1797542349.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/0000002488-26-000229-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/wk-form4_1797542349.xml",
+          "owners": [
+            {
+              "name": "Norrod Forrest Eugene",
+              "isDirector": "0",
+              "isOfficer": "1",
+              "officerTitle": "EVP,Networking & Systems Strat",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "EVP,Networking & Systems Strat",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 480.0,
+              "price_per_share": 410.53,
+              "value_usd": 197054.4
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 2080.0,
+              "price_per_share": 411.1,
+              "value_usd": 855088.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 120.0,
+              "price_per_share": 412.8,
+              "value_usd": 49536.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 242.0,
+              "price_per_share": 413.77,
+              "value_usd": 100132.34
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 80.0,
+              "price_per_share": 414.72,
+              "value_usd": 33177.6
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 800.0,
+              "price_per_share": 416.94,
+              "value_usd": 333552.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 1760.0,
+              "price_per_share": 418.16,
+              "value_usd": 735961.6
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 4238.0,
+              "price_per_share": 419.27,
+              "value_usd": 1776866.26
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 200.0,
+              "price_per_share": 419.68,
+              "value_usd": 83936.0
+            }
+          ],
+          "derivative_transactions": [],
+          "transaction_summary": {
+            "open_market_sold_shares": 10000.0,
+            "open_market_sold_value_usd": 4165304.2,
+            "tax_withholding_shares": 0,
+            "tax_withholding_value_usd": 0,
+            "acquired_shares": 0,
+            "derivative_exercised_shares": 0
+          }
+        }
+      ],
+      "news": {
+        "source": "Google News RSS search",
+        "query_24h": "AMD stock when:1d",
+        "articles_24h": 100,
+        "articles_24h_capped": true,
+        "query_prev_day": "AMD stock after:2026-12-16 before:2026-12-17",
+        "articles_prev_day": 100,
+        "spike_x": null,
+        "spike_capped": true,
+        "top_headlines": [
+          {
+            "title": "Chip Stocks SanDisk, Western Digital, Nvidia, and AMD Are Falling in Premarket Trading. Here’s Why - TipRanks",
+            "source": "TipRanks",
+            "published_utc": "2026-12-18T10:53:45Z",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmlXanBRTlJ1MTh4TjB0QTh1VnVHc3VQdHV1WlVqcF9MVWxYcG1uekJUUmVpRndzb2prMjhuOWFpcHZXS29vQUFsSGpZeG1EXzQ5a09SOEtrZENVZVZpMnVYTk1GN0hacDJQN3BOcTlEZXVtUUxNY29JcE1GU0lZeHM3UE1LcWM2ZVNtNGZwdlNLbDllbnhsdC1HSnZZR3lnMEp4LXR2RnM0ajdtTVhCTk1nNjJOd3RW?oc=5"
+          },
+          {
+            "title": "Why is Advanced Micro Devices stock sliding today? - Investing.com",
+            "source": "Investing.com",
+            "published_utc": "2026-12-18T10:36:37Z",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeERsU21nblRwLW5jVDVMSERjV2ZkblViTEM5dERuMUJmcGtFSkRlNjBGS3lQc09FQ3BCc09KbGlsaC1jRnN6OS0yWHRfTmE0RjZKYklKUWtFZ2h4QlJGbXpaWnNzV0R0LW9jSXlzeDJyLWsxcC16bEpDcHVkUTVsNWRYWTFPUXVrUDlNLUFGaTlxOWpxR0hNMjRQbG1nSnR4YV9MQkZGcGo2aXdJS1ZBZw?oc=5"
+          },
+          {
+            "title": "The A.I. Rally Is Back: Nvidia, Arm and AMD Jump More Than 11 Percent - www.trendingtopics.eu",
+            "source": "www.trendingtopics.eu",
+            "published_utc": "2026-12-18T08:37:28Z",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjTGRzUGpIOVNvOUllVnlCTV9TNjltVjA5b2pobVFTaGx4ajFNMjZYcHBfZThOR3hzaERzOHpUajNreDNYdXowMkRzQkYwUDgya0F4bW5vdHZNY3ZDa3E4R0FjTXBTOWJ3bzFCWW5R?oc=5"
+          },
+          {
+            "title": "AMD Shares Gain 6.01% to $492.81, Below $513.69 Resistance - www.tokenpost.com",
+            "source": "www.tokenpost.com",
+            "published_utc": "2026-12-18T08:16:37Z",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sUVdOMFZUYUdibjBFVmxEUDRVd3YyZzVPLUY0TFZqX2x5VkJQRjR2ejBfcDAxMmtNTEZUbk83UllQMFI1MkVOM0NHOHA1T2hOM0Jmbnl3aTd6dw?oc=5"
+          },
+          {
+            "title": "AMD Stock Price Prediction: $492.81 tests resistance after a 2027 AI-growth signal - Blockchain News",
+            "source": "Blockchain News",
+            "published_utc": "2026-12-18T08:12:00Z",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVU1JdnZRc2lJVzBXOXA5ZXlEUVRZdU1jR0ZnYkI3cUlfSi1kMWdsLTFlTHprQTRKQ3J2V1RWLUc2NHRvODEtRjk1blNBU3pRM3pCcmVoODE0eGFna3lzZDZVcnBvOG9EVVZDSmc4Smplb0VKelBndXdrLUp0VWMtRmRKNzZwQXl5VmdEUGo2ODdWLTJadlFheXVB?oc=5"
+          },
+          {
+            "title": "Key facts: AMD sees 2027 AI growth; analysts reset targets; partners with Darkbloom - TradingView",
+            "source": "TradingView",
+            "published_utc": "2026-12-18T08:00:00Z",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNi1HbS1DcmJwdDUtQWJtZGt3Mm9UbUs3TlZUNVZ2TVZIZFJLaXhqUjR5cGhybDJDUmtIcFhNbEhmTENDdXJXclJVUkZxVUFtcGFVeGlRbmswQXo4MTM5TmsweUk2c0p5U2pSWm1UZ0dEWVNBNnVYTXN0cmpwWWE0MmM4NUc1MkFBZGZZb1c5TWROalZ2S0hSRGR3WldtM3RXeHdRNUo4dzViaHdpdXlzZDE0azV0ZERHT3RNSzd1QmltaDhHbHMtYVE1UTNod1dDU0Z5SnllYW9NQQ?oc=5"
+          }
+        ],
+        "tone": {
+          "articles_scored": 100,
+          "positive_headlines": 33,
+          "negative_headlines": 12,
+          "net_tone_pct": 21.0,
+          "method": "deterministic lexicon on Google News headlines (ingredient only, not a product)"
+        }
+      },
+      "social": {
+        "source": "Bluesky api.bsky.app app.bsky.feed.searchPosts (unauthenticated)",
+        "queries": [
+          {
+            "query": "$AMD",
+            "returned": 100,
+            "covered_hours": 5.8,
+            "capped_at_100": true,
+            "capped_within_24h": true
+          },
+          {
+            "query": "AMD",
+            "returned": 100,
+            "covered_hours": 5.8,
+            "capped_at_100": true,
+            "capped_within_24h": true
+          }
+        ],
+        "unique_posts_retrieved": 100,
+        "matched_posts": 85,
+        "mentions_6h": 85,
+        "mentions_24h": 85,
+        "cashtag_mentions_24h": 3,
+        "mentions_prev_24h": null,
+        "spike_x": null,
+        "lower_bound": true,
+        "method_note": "searchPosts returns max 100 posts per query and cursor page 2 is 403; when the 100-cap is hit inside 24h the count is a lower bound (≥). Keyword search includes non-financial brand chatter, so treat this as one ingredient only.",
+        "sample_texts": [
+          {
+            "published_utc": "2026-12-18T11:30:08.611005Z",
+            "has_cashtag": true,
+            "text": "Semiconductors were the standout theme: $SOXX climbed 8.73% and $SMH 8.33%, with major moves in $NVDA, $AMD, $MRVL, and $TSM."
+          },
+          {
+            "published_utc": "2026-12-18T11:30:05.553199Z",
+            "has_cashtag": true,
+            "text": "Key Mover for Dec 17: $AMD (▲11.60%) Jumped 11.60% and is up 24.48% over 5 days, marking one of the strongest rebounds in the chip complex."
+          },
+          {
+            "published_utc": "2026-12-18T06:29:27.161Z",
+            "has_cashtag": true,
+            "text": "app.tandemtrader.com/12-18-by-kj  $SPY $QQQ $SMH $MU $SNDK $AMD $NVDA $AAPL $META $AMZN"
+          }
+        ]
+      },
+      "earnings_8k_2_02_dates": [
+        "2026-11-03",
+        "2026-08-04",
+        "2026-05-05",
+        "2026-02-03"
+      ],
+      "earnings_calendar_upcoming": [
+        {
+          "symbol": "AMD",
+          "name": "ADVANCED MICRO DEVICES INC",
+          "reportDate": "2027-02-02",
+          "fiscalDateEnding": "2026-12-31",
+          "estimate": "2.59",
+          "currency": "USD",
+          "timeOfTheDay": ""
+        }
+      ],
+      "verified_highlights": {
+        "form": "Form 4 × 2 (2026-12-17 16:19–16:21 ET)",
+        "bullets": [
+          "Chair/President/CEO Lisa T. Su: 2026-12-15 장내 매도 40,000주 (7,920주 @ $410.05 + 32,080주 @ $411.08) = 약 $16.44M.",
+          "EVP Forrest Eugene Norrod: 2026-12-15 장내 매도 10,000주 (9건 체결, 평균 약 $416.53) = 약 $4.17M.",
+          "두 건 합계 약 $20.6M 어내 매도 — 가격 급등(전일 +11.6% to $507.18) 직전 거래일(12-15) 체결분이 12-17 장 마감 후 공시됨.",
+          "다음 실적: Alpha Vantage 캘린더 2027-02-02 (FQ4 2026, EPS 추정 $2.59)."
+        ],
+        "next_earnings": "2027-02-02 (Alpha Vantage EARNINGS_CALENDAR, EPS 추정 $2.59)"
+      },
+      "signal": {
+        "priority": "high",
+        "catalyst_types": [
+          "Form 4 장내 매도 $20.6M",
+          "뉴스 언급 24h 상한(100+)",
+          "Bluesky 언급 활발"
+        ],
+        "rule_hits": [
+          "insider open-market sale $20.6M (>= $10M)",
+          "prior close +11.6%"
+        ]
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe Inc.",
+      "quote": {
+        "source": "CNBC quick quote (quote.cnbc.com)",
+        "name": "Adobe Inc.",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "market_status": "PRE_MKT",
+        "as_of_quote_time": "Fri Dec 18 06:31:21 EST 2026",
+        "last_close": {
+          "date": "2026-12-17",
+          "price": 202.45,
+          "change_pct": 0.5813,
+          "prev_close": 201.28
+        },
+        "premarket": {
+          "type": "PRE_MKT",
+          "price": 203.66,
+          "change_pct": 0.5977,
+          "time": "2026-12-18T06:28:30.412-0500",
+          "volume": 12988.0
+        },
+        "fundamentals": {
+          "market_cap": "78793.54M",
+          "pe_ttm": 11.0708,
+          "week52_high": 359.6699,
+          "week52_low": 190.12,
+          "one_year_price_change_pct": -41.8063,
+          "ten_day_avg_volume": 7275197.0,
+          "dividend": null
+        }
+      },
+      "new_sec_filings": [
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T22:39:45Z",
+          "accepted_kst": "2026-12-18 07:39 KST",
+          "accession": "0000796343-26-000185",
+          "primary_document": "xslF345X06/wk-form4_1797547182.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/0000796343-26-000185-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/wk-form4_1797547182.xml",
+          "owners": [
+            {
+              "name": "NARAYEN SHANTANU",
+              "isDirector": "1",
+              "isOfficer": "0",
+              "officerTitle": "",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "Director",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 35326.0,
+              "price_per_share": 198.1138,
+              "value_usd": 6998568.1
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 19676.0,
+              "price_per_share": 198.9469,
+              "value_usd": 3914479.2
+            },
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 1221.0,
+              "price_per_share": 199.4824,
+              "value_usd": 243568.01
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 4373.0,
+              "price_per_share": 195.7579,
+              "value_usd": 856049.3
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 9301.0,
+              "price_per_share": 196.6031,
+              "value_usd": 1828605.43
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 6310.0,
+              "price_per_share": 197.5697,
+              "value_usd": 1246664.81
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 2465.0,
+              "price_per_share": 198.7471,
+              "value_usd": 489911.6
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 12791.0,
+              "price_per_share": 199.7871,
+              "value_usd": 2555476.8
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 7362.0,
+              "price_per_share": 200.4077,
+              "value_usd": 1475401.49
+            },
+            {
+              "date": "2026-12-16",
+              "code": "S",
+              "ad": "D",
+              "shares": 1175.0,
+              "price_per_share": 201.4888,
+              "value_usd": 236749.34
+            }
+          ],
+          "derivative_transactions": [],
+          "transaction_summary": {
+            "open_market_sold_shares": 100000.0,
+            "open_market_sold_value_usd": 19845474.08,
+            "tax_withholding_shares": 0,
+            "tax_withholding_value_usd": 0,
+            "acquired_shares": 0,
+            "derivative_exercised_shares": 0
+          }
+        },
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T22:39:35Z",
+          "accepted_kst": "2026-12-18 07:39 KST",
+          "accession": "0000796343-26-000184",
+          "primary_document": "xslF345X06/wk-form4_1797547172.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000184/0000796343-26-000184-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000184/wk-form4_1797547172.xml",
+          "owners": [
+            {
+              "name": "Day Steven",
+              "isDirector": "0",
+              "isOfficer": "1",
+              "officerTitle": "Interim CFO and SVP",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "Interim CFO and SVP",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "A",
+              "shares": 312.0,
+              "price_per_share": 0.0,
+              "value_usd": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "F",
+              "ad": "D",
+              "shares": 154.0,
+              "price_per_share": 198.12,
+              "value_usd": 30510.48
+            }
+          ],
+          "derivative_transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "D",
+              "shares": 312.0
+            }
+          ],
+          "transaction_summary": {
+            "open_market_sold_shares": 0,
+            "open_market_sold_value_usd": 0,
+            "tax_withholding_shares": 154.0,
+            "tax_withholding_value_usd": 30510.48,
+            "acquired_shares": 312.0,
+            "derivative_exercised_shares": 312.0
+          }
+        },
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T22:39:27Z",
+          "accepted_kst": "2026-12-18 07:39 KST",
+          "accession": "0000796343-26-000183",
+          "primary_document": "xslF345X06/wk-form4_1797547164.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000183/0000796343-26-000183-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000183/wk-form4_1797547164.xml",
+          "owners": [
+            {
+              "name": "Pentland Adele Louise",
+              "isDirector": "0",
+              "isOfficer": "1",
+              "officerTitle": "Chief Legal Officer & EVP",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "Chief Legal Officer & EVP",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "A",
+              "shares": 1950.0,
+              "price_per_share": 0.0,
+              "value_usd": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "F",
+              "ad": "D",
+              "shares": 966.0,
+              "price_per_share": 198.12,
+              "value_usd": 191383.92
+            }
+          ],
+          "derivative_transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "D",
+              "shares": 1950.0
+            }
+          ],
+          "transaction_summary": {
+            "open_market_sold_shares": 0,
+            "open_market_sold_value_usd": 0,
+            "tax_withholding_shares": 966.0,
+            "tax_withholding_value_usd": 191383.92,
+            "acquired_shares": 1950.0,
+            "derivative_exercised_shares": 1950.0
+          }
+        },
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T22:39:14Z",
+          "accepted_kst": "2026-12-18 07:39 KST",
+          "accession": "0000796343-26-000182",
+          "primary_document": "xslF345X06/wk-form4_1797547152.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000182/0000796343-26-000182-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000182/wk-form4_1797547152.xml",
+          "owners": [
+            {
+              "name": "Forusz Jillian",
+              "isDirector": "0",
+              "isOfficer": "1",
+              "officerTitle": "SVP & CAO",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "SVP & CAO",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "A",
+              "shares": 226.0,
+              "price_per_share": 0.0,
+              "value_usd": 0.0
+            },
+            {
+              "date": "2026-12-15",
+              "code": "F",
+              "ad": "D",
+              "shares": 112.0,
+              "price_per_share": 198.12,
+              "value_usd": 22189.44
+            }
+          ],
+          "derivative_transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "M",
+              "ad": "D",
+              "shares": 226.0
+            }
+          ],
+          "transaction_summary": {
+            "open_market_sold_shares": 0,
+            "open_market_sold_value_usd": 0,
+            "tax_withholding_shares": 112.0,
+            "tax_withholding_value_usd": 22189.44,
+            "acquired_shares": 226.0,
+            "derivative_exercised_shares": 226.0
+          }
+        }
+      ],
+      "news": {
+        "source": "Google News RSS search",
+        "query_24h": "ADBE stock when:1d",
+        "articles_24h": 20,
+        "articles_24h_capped": false,
+        "query_prev_day": "ADBE stock after:2026-12-16 before:2026-12-17",
+        "articles_prev_day": 37,
+        "spike_x": 0.54,
+        "spike_capped": false,
+        "top_headlines": [
+          {
+            "title": "Adobe executive chair Shantanu Narayen sells $19.8M in stock - Investing.com",
+            "source": "Investing.com",
+            "published_utc": "2026-12-18T09:47:47Z",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVB5SUlqbnRpaDVTRDlpVHZSR2ZjenozUGpZUWZxRFAyeFlQNmRpMWxyOGJUMUV0cTZZRGNaQlNlRWtMQVBVQzRtajBWMFlEZ0lwcFltLVFYMzlZQTBQb2JfcHRjd2l0LTFydHZJcGpLQUtHYVRnRmNnOVZHSW44Q09PbXNDMkxNREU4X2ZoZi02RXktWFd3V0FLT1JGZ0J2M0prSUoyTDBfZUxTVEdSLWdNWXV5cmxPYUJVdjJ5Uzc?oc=5"
+          },
+          {
+            "title": "ADBE Dec 2026 242.500 call (ADBE261218C00242500) stock price, news, quote and history - Yahoo Finance UK",
+            "source": "Yahoo Finance UK",
+            "published_utc": "2026-12-18T02:13:47Z",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0R3Fmb2E2S3FNNUxXazBDWjBMazhyVGJOQS1Cd3lDeUJGZlBtbFhfMVAyUDFvczdpZE91M0s1LTZyWGgyZndvOXRrQU8yeVQyT3FpTDE0aGl1YTBIUUwwS0VaSl9wdw?oc=5"
+          },
+          {
+            "title": "Adobe: The Risk Of Being PayPalled (NASDAQ:ADBE) - Seeking Alpha",
+            "source": "Seeking Alpha",
+            "published_utc": "2026-12-18T00:54:28Z",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaDd5ckdOcUtvY1dNR3g1eGdpbGtOQzdvNGJHSzhRaWtsYklZUnpxR2h4WkRNMTBxVkttemdjYkJJdEtVRUVBN0JJOW5WTlFxTnFaWFViUGZBNTVaS0JxV3BRMEtDX05UaGE3emVfcDEteDZxYlFic1hEdzREcGZITW1n?oc=5"
+          },
+          {
+            "title": "Adobe: Narayen Trust Sells 100K Shares for Tax, Estate Planning - StockTitan",
+            "source": "StockTitan",
+            "published_utc": "2026-12-17T22:40:14Z",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1NPTVlTdk5ld0pqTVBZWm9HbGU1ak45WFhmNkxPTE5PU2E2VGJWTlpxZTlVekNGblBqY3lIbmlqV3dEd18zQ3A2OFBjcUl4aEtSV3dya21wejlTUVQyNUYzaVVhOG1fakJtZzVyWVpLUzRkZHUtUDdmUzZFUHhUUkFIRG9aaEs3d2lXRzFBbm5wNC1JU1RERUJfRXV4azFLTTJ1UFZ3?oc=5"
+          },
+          {
+            "title": "Adobe Interim CFO Day Receives 312 Shares at Vesting - StockTitan",
+            "source": "StockTitan",
+            "published_utc": "2026-12-17T22:40:03Z",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcll3V3QwRW5NbFFQMFVqV1dqRER0ajBLUXFORDF2TVhxNlhkWXFaNmx4SzZQWHZUTmNUR3Bfckw1QlgxUVd4TTlVRm5OUHdiMFlFWllIa1lFbzFUYXVHdUwzVmVCcFhGeG1qSTZKMXowcnU2ZlEyb0xiODZjcHlIU1pYYklVYXpkd3FsWlI5bEstaEpROW0zUDRLZFdSR1VrRnFzVkRn?oc=5"
+          },
+          {
+            "title": "Adobe SVP & CAO Forusz Converts 226 Restricted Stock Units - StockTitan",
+            "source": "StockTitan",
+            "published_utc": "2026-12-17T22:39:53Z",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblhKcWNmRl9rbGtoS2NraWY0eUtFWk1nN2EzczJrSlM0OGVoWlRrN09GUTZYSkVVT194Mlp3TzVkc1pRQlFVU2g4YVZuaUZEb2FreFdhZmF2cVFta285TnRKLTNSMF9YOS1SYVp0QTBCY21jRk84a2dsbzZzSjNqNUtBN005blJXS1l6NjM2d09objEyMXNPWndiTmk2N1RxNi03aS1B?oc=5"
+          }
+        ],
+        "tone": {
+          "articles_scored": 20,
+          "positive_headlines": 1,
+          "negative_headlines": 3,
+          "net_tone_pct": -10.0,
+          "method": "deterministic lexicon on Google News headlines (ingredient only, not a product)"
+        }
+      },
+      "social": {
+        "source": "Bluesky api.bsky.app app.bsky.feed.searchPosts (unauthenticated)",
+        "queries": [
+          {
+            "query": "$ADBE",
+            "returned": 100,
+            "covered_hours": 183.4,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "ADBE",
+            "returned": 100,
+            "covered_hours": 183.4,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "Adobe",
+            "returned": 100,
+            "covered_hours": 8.8,
+            "capped_at_100": true,
+            "capped_within_24h": true
+          }
+        ],
+        "unique_posts_retrieved": 199,
+        "matched_posts": 131,
+        "mentions_6h": 60,
+        "mentions_24h": 97,
+        "cashtag_mentions_24h": 9,
+        "mentions_prev_24h": null,
+        "spike_x": null,
+        "lower_bound": true,
+        "method_note": "searchPosts returns max 100 posts per query and cursor page 2 is 403; when the 100-cap is hit inside 24h the count is a lower bound (≥). Keyword search includes non-financial brand chatter, so treat this as one ingredient only.",
+        "sample_texts": [
+          {
+            "published_utc": "2026-12-17T23:17:07.627414+00:00",
+            "has_cashtag": true,
+            "text": "🚨 $ADBE NARAYEN SHANTANU (Insider) sold 100,000 shares at an average price of $198.4547 per common share. (Date: 2026-12-16)"
+          },
+          {
+            "published_utc": "2026-12-17T23:16:51.945808+00:00",
+            "has_cashtag": true,
+            "text": "🚨 $ADBE Day Steven (Interim CFO and SVP) reported special transactions (Non-P/S)."
+          },
+          {
+            "published_utc": "2026-12-17T23:16:36.148385+00:00",
+            "has_cashtag": true,
+            "text": "🚨 $ADBE Pentland Adele Louise (Chief Legal Officer & EVP) reported special transactions (Non-P/S)."
+          }
+        ]
+      },
+      "earnings_8k_2_02_dates": [
+        "2026-12-09",
+        "2026-09-10",
+        "2026-06-11",
+        "2026-03-12"
+      ],
+      "earnings_calendar_upcoming": [],
+      "verified_highlights": {
+        "form": "Form 4 × 4 (2026-12-17 17:39 ET)",
+        "bullets": [
+          "Director(Executive Chair) Shantanu Narayen: 2026-12-15~16 장내 매도 100,000주 (평균 약 $198.45) = 약 $19.85M.",
+          "나머지 3건(Day Steven, Pentland Adele Louise, Forusz Jillian)은 옵션행사(M) 및 세금 원천징수(F) 거래 — 장내 매도 아님.",
+          "같은 24h 창의 뉴스 헤드라인 'Adobe executive chair Shantanu Narayen sells $19.8M in stock'과 일치.",
+          "직전 실적 8-K 2.02: 2026-12-09 (다음 분기 일정은 무료 캘린더에 미포함)."
+        ],
+        "next_earnings": "미확인 (직전 8-K 2.02: 2026-12-09)"
+      },
+      "signal": {
+        "priority": "high",
+        "catalyst_types": [
+          "Form 4 장내 매도 $19.8M",
+          "Bluesky 언급 활발"
+        ],
+        "rule_hits": [
+          "insider open-market sale $19.8M (>= $10M)"
+        ]
+      }
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "quote": {
+        "source": "CNBC quick quote (quote.cnbc.com)",
+        "name": "Marvell Technology, Inc.",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "market_status": "PRE_MKT",
+        "as_of_quote_time": "Fri Dec 18 06:31:26 EST 2026",
+        "last_close": {
+          "date": "2026-12-17",
+          "price": 176.685,
+          "change_pct": 11.0179,
+          "prev_close": 159.15
+        },
+        "premarket": {
+          "type": "PRE_MKT",
+          "price": 172.0,
+          "change_pct": -2.6516,
+          "time": "2026-12-18T06:30:52.685-0500",
+          "volume": 322845.0
+        },
+        "fundamentals": {
+          "market_cap": "155164.767M",
+          "pe_ttm": 111.8118,
+          "week52_high": 329.88,
+          "week52_low": 70.685,
+          "one_year_price_change_pct": 110.1641,
+          "ten_day_avg_volume": 22742572.0,
+          "dividend": 0.24
+        }
+      },
+      "new_sec_filings": [
+        {
+          "form": "S-4/A",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T21:22:43Z",
+          "accepted_kst": "2026-12-18 06:22 KST",
+          "accession": "0001104659-26-138474",
+          "primary_document": "tm2630233-6_s4a.htm",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm",
+          "description": "S-4/A 합병 등록신고서 수정",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/tm2630233-6_s4a.htm"
+        },
+        {
+          "form": "4",
+          "filing_date": "2026-12-17",
+          "accepted_utc": "2026-12-17T20:46:32Z",
+          "accepted_kst": "2026-12-18 05:46 KST",
+          "accession": "0001628280-26-080036",
+          "primary_document": "xslF345X06/wk-form4_1797540390.xml",
+          "items": "",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080036/0001628280-26-080036-index.htm",
+          "description": "Form 4 내부자 지분 변동",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026080036/wk-form4_1797540390.xml",
+          "owners": [
+            {
+              "name": "MURPHY MATTHEW J",
+              "isDirector": "1",
+              "isOfficer": "1",
+              "officerTitle": "Chairman of the Board and CEO",
+              "isTenPercentOwner": "0"
+            }
+          ],
+          "role": "Chairman of the Board and CEO",
+          "transactions": [
+            {
+              "date": "2026-12-15",
+              "code": "S",
+              "ad": "D",
+              "shares": 7500.0,
+              "price_per_share": 152.1,
+              "value_usd": 1140750.0
+            }
+          ],
+          "derivative_transactions": [],
+          "transaction_summary": {
+            "open_market_sold_shares": 7500.0,
+            "open_market_sold_value_usd": 1140750.0,
+            "tax_withholding_shares": 0,
+            "tax_withholding_value_usd": 0,
+            "acquired_shares": 0,
+            "derivative_exercised_shares": 0
+          }
+        }
+      ],
+      "news": {
+        "source": "Google News RSS search",
+        "query_24h": "MRVL stock when:1d",
+        "articles_24h": 47,
+        "articles_24h_capped": false,
+        "query_prev_day": "MRVL stock after:2026-12-16 before:2026-12-17",
+        "articles_prev_day": 26,
+        "spike_x": 1.81,
+        "spike_capped": false,
+        "top_headlines": [
+          {
+            "title": "Marvel Decor Ltd (MDL) Share Price Today, Live Chart and News - TechGraph",
+            "source": "TechGraph",
+            "published_utc": "2026-12-18T06:37:03Z",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dk1GZ0FiUllRZnhCWlNQaHRQOUNzWjVuZGttNmx5RVhFYkpYZ0VqVlNvdkU4UE5KOXlnRTgtRWFzc2hMNVZnSlRsMjM3TzRrZ2RORDVOMVlwaEU?oc=5"
+          },
+          {
+            "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "published_utc": "2026-12-18T05:54:00Z",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTJzSjhHeUJnOTRmcG9jMlM4YmNHbnY1U2tDZktGQVRPbWlnbDhCRndzb2VaUU1senloTDRSYUF3cEc5S0FIbHphY2VYV0JuLU9hZHZXTmlJQ1FtZVZESkRCS3RnVlJ6RWkzSE1Mc1RlcWdqaFpkOTB0QnAyV19XcTBRblE1djE0SEpFaFR1dHJwUXhXaC16TWln?oc=5"
+          },
+          {
+            "title": "MRVL261231P00070000 Interactive Stock Chart | MRVL Dec 2026 70.000 put Stock - Yahoo Finance",
+            "source": "Yahoo Finance",
+            "published_utc": "2026-12-18T04:23:32Z",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pSE1NNFNkZEhDbGtheGZZNEVweEhoN25uZW5iZ3BrSjh5VE5lNWxFN3QyNFpYUWFsSGdnSzBTUTNsbHl5bC02NG9PaW1QVnh2WXh5VldPWUhyYjdXUXJvQQ?oc=5"
+          },
+          {
+            "title": "When the Price Is Written in Pencil - Quantisnow",
+            "source": "Quantisnow",
+            "published_utc": "2026-12-18T04:09:23Z",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcGlFU240Y1RtNmVTVDlNWmNnLW1wbllJX3lBWEEtU3B2SWl1YVN4ZEVmUVNmYm8yN0JuMVh5V3hNNlliYU1SM2s1NDFqV0huZ1J1cU15WjJ0am0wQ3NpN3BWQXVfa1JMaWRlMWpGRHE2bWFPVzVWYzN0ZS1CcUdtMWhGYm9pVDFmcnBOSHVYeGF5ZzFPeHc?oc=5"
+          },
+          {
+            "title": "MRVL Jan 2027 185.000 put (MRVL270108P00185000) interactive stock chart - Yahoo Finance UK",
+            "source": "Yahoo Finance UK",
+            "published_utc": "2026-12-18T03:47:54Z",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XcHpHVHdOOFF3dUYxOGJvMTlCcUVzcnJWX3MtUjZEeV9vMXIwdmNnMmp4NUU3ak5KTW1JNFk5bHdTZVZYdjdGOEhRRmVVN0FDSS16MFBna2dCMzdsTi1DMXE4UGt0NkxYb3ZvbEFR?oc=5"
+          },
+          {
+            "title": "MRVL Dec 2026 118.000 call (MRVL261218C00118000) stock price, news, quote and history - Yahoo Finance UK",
+            "source": "Yahoo Finance UK",
+            "published_utc": "2026-12-18T02:06:12Z",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qOHpkalBncG1OOWFHQ0JNTDhScENyNGRGUEVDbmRIZlJtUnVQUlRZN1ViWjFZZC1BMnJ2RG43YXE1NG5aejQwYmlPTjRCRG56ZExqaFhwR3ZHSklQVGl0MzZZYkI3Zw?oc=5"
+          }
+        ],
+        "tone": {
+          "articles_scored": 47,
+          "positive_headlines": 9,
+          "negative_headlines": 4,
+          "net_tone_pct": 10.6,
+          "method": "deterministic lexicon on Google News headlines (ingredient only, not a product)"
+        }
+      },
+      "social": {
+        "source": "Bluesky api.bsky.app app.bsky.feed.searchPosts (unauthenticated)",
+        "queries": [
+          {
+            "query": "$MRVL",
+            "returned": 100,
+            "covered_hours": 321.4,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "MRVL",
+            "returned": 100,
+            "covered_hours": 321.4,
+            "capped_at_100": true,
+            "capped_within_24h": false
+          },
+          {
+            "query": "Marvell",
+            "returned": 96,
+            "covered_hours": 226.4,
+            "capped_at_100": false,
+            "capped_within_24h": false
+          }
+        ],
+        "unique_posts_retrieved": 170,
+        "matched_posts": 141,
+        "mentions_6h": 4,
+        "mentions_24h": 15,
+        "cashtag_mentions_24h": 12,
+        "mentions_prev_24h": 11,
+        "spike_x": 1.36,
+        "lower_bound": false,
+        "method_note": "searchPosts returns max 100 posts per query and cursor page 2 is 403; when the 100-cap is hit inside 24h the count is a lower bound (≥). Keyword search includes non-financial brand chatter, so treat this as one ingredient only.",
+        "sample_texts": [
+          {
+            "published_utc": "2026-12-18T11:30:08.611005Z",
+            "has_cashtag": true,
+            "text": "Semiconductors were the standout theme: $SOXX climbed 8.73% and $SMH 8.33%, with major moves in $NVDA, $AMD, $MRVL, and $TSM."
+          },
+          {
+            "published_utc": "2026-12-18T07:50:10.038Z",
+            "has_cashtag": true,
+            "text": "Broadcom invested $5M in HyperLight, a TFLN photonic chip startup, signaling early positioning in next-gen AI optical interconnect beyond silicon photonics. Wha"
+          },
+          {
+            "published_utc": "2026-12-18T07:27:39.816Z",
+            "has_cashtag": true,
+            "text": "Strong Green Day today and we’re starting to see signs of structure repair.   $NBIS $SITM $BE $MRVL have all developed a base and some are now retesting the 200"
+          }
+        ]
+      },
+      "earnings_8k_2_02_dates": [
+        "2026-12-01",
+        "2026-11-02",
+        "2026-08-27",
+        "2026-05-27"
+      ],
+      "earnings_calendar_upcoming": [],
+      "verified_highlights": {
+        "form": "S-4/A (Amendment No. 1, 2026-12-17 16:22 ET)",
+        "bullets": [
+          "Form S-4 등록신고서 수정(Amendment No. 1, No. 333-300349) — Marvell의 Lumentum Holdings 인수 관련 공동 위임장/설명서.",
+          "2026-11-01 체결된 Agreement and Plan of Merger(Marvell, Java Merger Sub I·II, Lumentum)에 따른 거래. 이미 발표된 딜의 등록서류 진행 단계.",
+          "Form 4: CEO Matthew J. Murphy가 2026-12-15 장내 매도 7,500주 @ $152.10 (약 $1.14M).",
+          "전일 종가 $176.69 (+11.0%), 프리마켓 -2.5%."
+        ],
+        "next_earnings": "다음 분기 실적 일정은 이번 24시간 창의 무료 소스에서 미확인 (직전 8-K 2.02: 2026-12-01)."
+      },
+      "signal": {
+        "priority": "medium",
+        "catalyst_types": [
+          "S-4/A 합병 등록서류 수정",
+          "Form 4 장내 매도 $1.1M",
+          "뉴스 급증 1.81x"
+        ],
+        "rule_hits": [
+          "insider open-market sale $1.1M",
+          "prior close +11.0%"
+        ]
+      }
+    }
+  ],
+  "cost_metrics": {
+    "http_requests": 47,
+    "http_requests_by_host": {
+      "www.alphavantage.co": {
+        "calls": 1,
+        "bytes": 102667,
+        "errors": 0,
+        "rate_limited": 0
+      },
+      "data.sec.gov": {
+        "calls": 5,
+        "bytes": 789562,
+        "errors": 0,
+        "rate_limited": 0
+      },
+      "www.sec.gov": {
+        "calls": 11,
+        "bytes": 776838,
+        "errors": 0,
+        "rate_limited": 0
+      },
+      "quote.cnbc.com": {
+        "calls": 5,
+        "bytes": 11841,
+        "errors": 0,
+        "rate_limited": 0
+      },
+      "news.google.com": {
+        "calls": 11,
+        "bytes": 823839,
+        "errors": 1,
+        "rate_limited": 1
+      },
+      "api.bsky.app": {
+        "calls": 14,
+        "bytes": 3343728,
+        "errors": 0,
+        "rate_limited": 0
+      }
+    },
+    "total_bytes": 5848475,
+    "elapsed_seconds": 18.1,
+    "rate_limited_429": 1,
+    "errors": 1
+  },
+  "how_to_read": {
+    "priority": "high = 8-K 2.02 earnings with |premarket|>=3% or news spike>=2x, OR open-market insider sale >= $10M. medium = other material filing / insider sale < $10M. low = nothing material.",
+    "tone": "deterministic headline lexicon (-100..+100) — one ingredient only, not a sentiment product.",
+    "bluesky": "public searchPosts; max 100 posts/query; lower_bound=true means the 24h count is a minimum (≥) because the cap was hit inside 24h.",
+    "not_investment_advice": true
+  }
+}

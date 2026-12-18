@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stock-catalyst-mcp"
+version = "0.1.0"
+description = "Local stdio MCP server: a 'what changed on my watchlist today' diff from free public sources (SEC EDGAR filings, Google News, Bluesky, quotes). Not investment advice."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["mcp", "model-context-protocol", "stocks", "sec-edgar", "watchlist", "catalysts"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "mcp>=2.0,<3",
+]
+
+[project.scripts]
+stock-catalyst-mcp = "stock_catalyst_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/splee73/stock-catalyst-mcp"
+Repository = "https://github.com/splee73/stock-catalyst-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stock_catalyst_mcp"]

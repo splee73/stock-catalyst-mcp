@@ -1,0 +1,80 @@
+name: Demand survey / waitlist
+description: 4 questions about a hosted Stock Catalyst (watchlist catalyst diff) — price model, watchlist size, run frequency, would you pay. Your answer is a public GitHub issue.
+title: "[survey] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Thanks — 30 seconds.** This decides whether a hosted version of
+        [Stock Catalyst](https://github.com/splee73/stock-catalyst-mcp) gets built. The local MCP server
+        stays free either way.
+
+        Everything here is informational data aggregation — **not investment advice.**
+
+        > Your answer is a **public GitHub issue** under your username. Answer only what you are happy to
+        > post publicly; a ticker count and a price opinion is all that is asked. No email needed.
+
+  - type: dropdown
+    id: price-model
+    attributes:
+      label: 1. Which price model would you actually pick?
+      description: Hosted version, same diff, no local Python, runs on a schedule.
+      options:
+        - "$0.05 per ticker report (10 tickers daily ≈ $0.50/day, cap 20 tickers = $1.00/run)"
+        - "$9 per month (flat, up to 10 tickers)"
+        - "$19 per month (flat, up to 30 tickers)"
+        - "Free only — I would not pay"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: watchlist-size
+    attributes:
+      label: 2. How many tickers would be on your watchlist?
+      options:
+        - "1–5"
+        - "6–10"
+        - "11–20"
+        - "21–50"
+        - "50+"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: run-frequency
+    attributes:
+      label: 3. How often would you want it to run?
+      options:
+        - "Daily (before the US open / after the close)"
+        - "Weekly"
+        - "On demand only (I call it when I need it)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: would-pay
+    attributes:
+      label: 4. Would you pay for a hosted version?
+      options:
+        - "Yes — at the option I chose above"
+        - "Maybe — depends on the data quality I see"
+        - "No"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-matters
+    attributes:
+      label: Optional — what would make it worth paying for (or definitely not)?
+      description: A source you need (e.g. Korean filings, options flow), a format, a schedule. Ticker examples welcome.
+      placeholder: "e.g. I need pre-market gap + Form 4 only, delivered to Slack at 08:00 KST."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contact-ok
+    attributes:
+      label: Optional
+      options:
+        - label: "You may @-mention me here when the hosted version opens (otherwise I will just watch the repo)"
+          required: false

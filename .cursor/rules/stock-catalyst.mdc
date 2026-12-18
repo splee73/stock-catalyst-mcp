@@ -1,0 +1,31 @@
+---
+description: Watchlist catalyst diff over MCP — new SEC filings, insider sales, news spike, chatter, pre-market. Use for "what changed on my watchlist / did an insider sell / any filing on X". Not investment advice.
+globs: ["**/*.md", "**/*.py", "**/*.ts"]
+alwaysApply: false
+---
+
+# Stock Catalyst (MCP)
+
+Tool: `stock-catalyst` → `watchlist_diff(tickers, window_hours=24)`, `ticker_catalysts(ticker, window_hours=24, include_earnings_excerpt=False)`.
+
+## Rules for answers
+
+1. Call `watchlist_diff` before commenting on a stock's news. Do not answer from memory; prices and
+   filings move.
+2. Report the **change**, with the filing link: form, item (e.g. 8-K item 2.02), accepted time (KST),
+   EDGAR URL. Never summarise a filing you have not seen in the tool output.
+3. HIGH priority = earnings release + (|pre-market| ≥ 3% or news ≥ 2×) or insider open-market sale
+   ≥ $10M. Say which rule fired; do not invent priorities.
+4. Mark floor values: Bluesky counts shown with `≥` are lower bounds (100-post query cap).
+5. No recommendations, no target prices, no predictions. Add **투자 조언이 아닙니다 / Not investment advice.**
+6. Tickers are US-listed only (SEC CIK map). If a ticker is unsupported, say so — do not substitute a
+   similar symbol.
+
+## Install (once, if missing)
+
+```json
+{ "mcpServers": { "stock-catalyst": { "command": "uvx",
+  "args": ["--from", "git+https://github.com/splee73/stock-catalyst-mcp", "stock-catalyst-mcp"] } } }
+```
+
+Set `STOCK_CATALYST_USER_AGENT="yourapp/0.1 (contact: you@example.com)"` — SEC rejects unattributed agents.

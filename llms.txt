@@ -1,0 +1,30 @@
+# Stock Catalyst — watchlist catalyst diff over MCP
+
+> Stock Catalyst is a local MCP server that answers "what changed on my watchlist since yesterday"
+> for US stocks: new SEC filings (8-K, 10-Q, Form 4 insider trades, S-3ASR, S-4/A), news volume and
+> headlines, Bluesky chatter, and the pre-market move — per ticker, with the EDGAR original linked.
+> It uses only free public sources (SEC EDGAR, CNBC quotes, Google News RSS, Bluesky, Alpha Vantage
+> demo). No API key, no account, no payment.
+
+Not investment advice. 투자 조언이 아닙니다.
+
+## Run it
+
+- stdio MCP server, Python 3.10+
+- `uvx --from git+https://github.com/splee73/stock-catalyst-mcp stock-catalyst-mcp`
+- tools: `watchlist_diff(tickers, window_hours=24)` · `ticker_catalysts(ticker, window_hours=24, include_earnings_excerpt=false)`
+- set `STOCK_CATALYST_USER_AGENT="yourapp/0.1 (contact: you@example.com)"` — SEC requires a real contact
+
+## Read more
+
+- [README.md](https://github.com/splee73/stock-catalyst-mcp/blob/main/README.md) — install, tools, sources, limits
+- [sample-report-2026-12-18.md](https://github.com/splee73/stock-catalyst-mcp/blob/main/sample-report-2026-12-18.md) — a real dated run (2026-12-18 20:31 KST, 5 tickers, 12 new SEC filings)
+- [PRICING.md](https://github.com/splee73/stock-catalyst-mcp/blob/main/PRICING.md) — how a hosted version would be priced and what would have to be true
+- [skills/stock-catalyst/SKILL.md](https://github.com/splee73/stock-catalyst-mcp/blob/main/skills/stock-catalyst/SKILL.md) — Claude skill
+- [.cursor/rules/stock-catalyst.mdc](https://github.com/splee73/stock-catalyst-mcp/blob/main/.cursor/rules/stock-catalyst.mdc) — Cursor rule
+- [Demand survey / waitlist](https://github.com/splee73/stock-catalyst-mcp/issues/new?template=demand-survey.yml) — 4 questions: price model, watchlist size, run frequency, would you pay
+
+## Source of record
+
+- SEC EDGAR: https://www.sec.gov/edgar/search/
+- Alpha Vantage premium pricing: https://www.alphavantage.co/premium/
