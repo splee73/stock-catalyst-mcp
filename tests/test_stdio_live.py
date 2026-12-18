@@ -6,6 +6,11 @@ prints what came back. This hits the real public sources, so it needs network.
 
     python tests/test_stdio_live.py [TICKER]
 
+Set STOCK_CATALYST_TEST_CMD to test another launch path, e.g. the published package:
+
+    STOCK_CATALYST_TEST_CMD="uvx --from git+https://github.com/splee73/stock-catalyst-mcp stock-catalyst-mcp" \
+        python tests/test_stdio_live.py MU
+
 Exit code 0 means initialize, tools/list and tools/call all answered.
 """
 
@@ -14,6 +19,7 @@ from __future__ import annotations
 import asyncio
 import json
 import os
+import shlex
 import sys
 
 from mcp import types
@@ -22,11 +28,16 @@ from mcp.client.stdio import StdioServerParameters, stdio_client
 
 
 async def main(ticker: str) -> int:
-    params = StdioServerParameters(
-        command=sys.executable,
-        args=["-m", "stock_catalyst_mcp"],
-        env={**os.environ},
-    )
+    override = os.environ.get("STOCK_CATALYST_TEST_CMD")
+    if override:
+        parts = shlex.split(override)
+        params = StdioServerParameters(command=parts[0], args=parts[1:], env={**os.environ})
+    else:
+        params = StdioServerParameters(
+            command=sys.executable,
+            args=["-m", "stock_catalyst_mcp"],
+            env={**os.environ},
+        )
     async with stdio_client(params) as (read_stream, write_stream):
         async with ClientSession(read_stream, write_stream) as session:
             init = await session.initialize()
