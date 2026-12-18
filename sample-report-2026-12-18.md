@@ -5,7 +5,7 @@
 산출물: `sample-output.json` (기계용) · 이 저장소 [`src/stock_catalyst_mcp/`](src/stock_catalyst_mcp/) (같은 수집 로직을 담은 로컬 MCP 서버) · [`PRICING.md`](PRICING.md) (가격·검증 기준)
 
 > 이 문서는 **샘플(첫 실행)** 입니다. 프로덕션에서는 종목별 KVS 스냅샷(공시 accession, Form 4 accession, 뉴스 URL, Bluesky post id)을 저장해 두고 다음 실행에서 **처음 보는 항목만** 남깁니다(첫 실행은 기준선만 저장, 알림 0 — 2호·4호 Actor와 같은 방식). 샘플은 기준선이 없어 최근 24시간 창 안에 접수된 항목 전체를 "새 재료"로 보여 줍니다.
-> 투자 조언이 아닙니다. 본문의 수치는 모두 2026-12-18 20:31 KST 기준 무료 공개 소스 실측값입니다.
+> **투자 조언이 아닙니다 / Not investment advice.** 본문의 수치는 모두 2026-12-18 20:31 KST 기준 무료 공개 소스 실측값입니다.
 
 ---
 
